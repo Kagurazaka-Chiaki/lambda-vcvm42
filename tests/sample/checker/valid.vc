@@ -1,0 +1,10 @@
+int square(int value) {
+  return value * value;
+}
+
+int main() {
+  int result;
+  result = square(4);
+  putIntLn(result);
+  return 0;
+}

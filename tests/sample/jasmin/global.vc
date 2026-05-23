@@ -1,0 +1,7 @@
+int counter = 1;
+float scale = 2;
+
+int main() {
+  putIntLn(counter);
+  return 0;
+}

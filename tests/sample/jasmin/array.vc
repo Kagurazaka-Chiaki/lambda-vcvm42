@@ -1,0 +1,7 @@
+int main() {
+  int values[3];
+  values[0] = 7;
+  values[1] = values[0] + 1;
+  putIntLn(values[1]);
+  return 0;
+}

@@ -1,0 +1,22 @@
+CompileFlags:
+  Add:
+    - -std=c++23
+  Remove:
+    - /std:c++*
+    - -std:c++*
+  CompilationDatabase: build/windows-clangcl-llvmcov
+
+Diagnostics:
+  UnusedIncludes: Strict
+  MissingIncludes: Strict
+  Suppress:
+    - "*"
+
+---
+If:
+  PathMatch: .*/third_party/.*
+Index:
+  Background: Skip
+Diagnostics:
+  Suppress:
+    - "*"

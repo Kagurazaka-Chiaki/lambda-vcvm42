@@ -1,0 +1,9 @@
+int twice(int value) {
+  return value + value;
+}
+
+int main() {
+  int result;
+  result = twice(21);
+  return result;
+}
